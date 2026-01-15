@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #22c55e;
+  color: black;
+  margin-top: 20px;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.box {
+  margin-top: 25px;
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
